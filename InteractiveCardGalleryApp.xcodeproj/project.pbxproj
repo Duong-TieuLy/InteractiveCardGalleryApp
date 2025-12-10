@@ -7,16 +7,29 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		8E6273522EE6E6F70067A4C6 /* FeatureRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E6273512EE6E6F70067A4C6 /* FeatureRow.swift */; };
 		8EAD18BE2EE5864A007CF9D3 /* Tests_iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18BD2EE5864A007CF9D3 /* Tests_iOS.swift */; };
 		8EAD18C02EE5864A007CF9D3 /* Tests_iOSLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18BF2EE5864A007CF9D3 /* Tests_iOSLaunchTests.swift */; };
 		8EAD18CA2EE5864A007CF9D3 /* Tests_macOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18C92EE5864A007CF9D3 /* Tests_macOS.swift */; };
 		8EAD18CC2EE5864A007CF9D3 /* Tests_macOSLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18CB2EE5864A007CF9D3 /* Tests_macOSLaunchTests.swift */; };
 		8EAD18CD2EE5864A007CF9D3 /* InteractiveCardGalleryAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18A52EE58648007CF9D3 /* InteractiveCardGalleryAppApp.swift */; };
 		8EAD18CE2EE5864A007CF9D3 /* InteractiveCardGalleryAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18A52EE58648007CF9D3 /* InteractiveCardGalleryAppApp.swift */; };
-		8EAD18CF2EE5864A007CF9D3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18A62EE58648007CF9D3 /* ContentView.swift */; };
-		8EAD18D02EE5864A007CF9D3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18A62EE58648007CF9D3 /* ContentView.swift */; };
 		8EAD18D12EE5864A007CF9D3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8EAD18A72EE5864A007CF9D3 /* Assets.xcassets */; };
 		8EAD18D22EE5864A007CF9D3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8EAD18A72EE5864A007CF9D3 /* Assets.xcassets */; };
+		8EAD18E52EE586C6007CF9D3 /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18E42EE586C6007CF9D3 /* Product.swift */; };
+		8EAD18E82EE58716007CF9D3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18E72EE58716007CF9D3 /* ContentView.swift */; };
+		8EAD18EB2EE58742007CF9D3 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18EA2EE58742007CF9D3 /* CardView.swift */; };
+		8EAD18ED2EE5876E007CF9D3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18E72EE58716007CF9D3 /* ContentView.swift */; };
+		8EAD18EF2EE58789007CF9D3 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18EE2EE58789007CF9D3 /* DetailView.swift */; };
+		8EAD18F22EE58831007CF9D3 /* ProductGalleryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18F12EE58831007CF9D3 /* ProductGalleryViewModel.swift */; };
+		8EAD18F32EE58831007CF9D3 /* ProductGalleryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18F12EE58831007CF9D3 /* ProductGalleryViewModel.swift */; };
+		8EAD18F72EE58A89007CF9D3 /* ProductFeature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18F62EE58A89007CF9D3 /* ProductFeature.swift */; };
+		8EAD18F92EE58A9E007CF9D3 /* ProductCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18F82EE58A9E007CF9D3 /* ProductCategory.swift */; };
+		8EAD18FB2EE58AC5007CF9D3 /* CardItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18FA2EE58AC5007CF9D3 /* CardItem.swift */; };
+		8EAD18FD2EE58B2C007CF9D3 /* CategoryChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18FC2EE58B2C007CF9D3 /* CategoryChip.swift */; };
+		8EAD18FF2EE58B7B007CF9D3 /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD18FE2EE58B7B007CF9D3 /* CartView.swift */; };
+		8EAD19012EE58FD0007CF9D3 /* CartItemRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD19002EE58FD0007CF9D3 /* CartItemRow.swift */; };
+		8EAD19032EE59052007CF9D3 /* FilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAD19022EE59052007CF9D3 /* FilterView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -37,8 +50,8 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		8E6273512EE6E6F70067A4C6 /* FeatureRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureRow.swift; sourceTree = "<group>"; };
 		8EAD18A52EE58648007CF9D3 /* InteractiveCardGalleryAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractiveCardGalleryAppApp.swift; sourceTree = "<group>"; };
-		8EAD18A62EE58648007CF9D3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		8EAD18A72EE5864A007CF9D3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		8EAD18AC2EE5864A007CF9D3 /* InteractiveCardGalleryApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InteractiveCardGalleryApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		8EAD18B22EE5864A007CF9D3 /* InteractiveCardGalleryApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InteractiveCardGalleryApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -49,6 +62,18 @@
 		8EAD18C52EE5864A007CF9D3 /* Tests macOS.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Tests macOS.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		8EAD18C92EE5864A007CF9D3 /* Tests_macOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests_macOS.swift; sourceTree = "<group>"; };
 		8EAD18CB2EE5864A007CF9D3 /* Tests_macOSLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests_macOSLaunchTests.swift; sourceTree = "<group>"; };
+		8EAD18E42EE586C6007CF9D3 /* Product.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Product.swift; sourceTree = "<group>"; };
+		8EAD18E72EE58716007CF9D3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8EAD18EA2EE58742007CF9D3 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
+		8EAD18EE2EE58789007CF9D3 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		8EAD18F12EE58831007CF9D3 /* ProductGalleryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductGalleryViewModel.swift; sourceTree = "<group>"; };
+		8EAD18F62EE58A89007CF9D3 /* ProductFeature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductFeature.swift; sourceTree = "<group>"; };
+		8EAD18F82EE58A9E007CF9D3 /* ProductCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCategory.swift; sourceTree = "<group>"; };
+		8EAD18FA2EE58AC5007CF9D3 /* CardItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardItem.swift; sourceTree = "<group>"; };
+		8EAD18FC2EE58B2C007CF9D3 /* CategoryChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryChip.swift; sourceTree = "<group>"; };
+		8EAD18FE2EE58B7B007CF9D3 /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		8EAD19002EE58FD0007CF9D3 /* CartItemRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartItemRow.swift; sourceTree = "<group>"; };
+		8EAD19022EE59052007CF9D3 /* FilterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -97,8 +122,10 @@
 		8EAD18A42EE58648007CF9D3 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
+				8EAD18E32EE5869D007CF9D3 /* ViewModels */,
+				8EAD18E22EE58697007CF9D3 /* Views */,
+				8EAD18E12EE58690007CF9D3 /* Models */,
 				8EAD18A52EE58648007CF9D3 /* InteractiveCardGalleryAppApp.swift */,
-				8EAD18A62EE58648007CF9D3 /* ContentView.swift */,
 				8EAD18A72EE5864A007CF9D3 /* Assets.xcassets */,
 			);
 			path = Shared;
@@ -139,6 +166,40 @@
 				8EAD18CB2EE5864A007CF9D3 /* Tests_macOSLaunchTests.swift */,
 			);
 			path = "Tests macOS";
+			sourceTree = "<group>";
+		};
+		8EAD18E12EE58690007CF9D3 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8EAD18E42EE586C6007CF9D3 /* Product.swift */,
+				8EAD18F62EE58A89007CF9D3 /* ProductFeature.swift */,
+				8EAD18F82EE58A9E007CF9D3 /* ProductCategory.swift */,
+				8EAD18FA2EE58AC5007CF9D3 /* CardItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		8EAD18E22EE58697007CF9D3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8EAD18E72EE58716007CF9D3 /* ContentView.swift */,
+				8EAD18EA2EE58742007CF9D3 /* CardView.swift */,
+				8EAD18EE2EE58789007CF9D3 /* DetailView.swift */,
+				8EAD18FC2EE58B2C007CF9D3 /* CategoryChip.swift */,
+				8EAD18FE2EE58B7B007CF9D3 /* CartView.swift */,
+				8EAD19002EE58FD0007CF9D3 /* CartItemRow.swift */,
+				8EAD19022EE59052007CF9D3 /* FilterView.swift */,
+				8E6273512EE6E6F70067A4C6 /* FeatureRow.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8EAD18E32EE5869D007CF9D3 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				8EAD18F12EE58831007CF9D3 /* ProductGalleryViewModel.swift */,
+			);
+			path = ViewModels;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -299,8 +360,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8EAD18CF2EE5864A007CF9D3 /* ContentView.swift in Sources */,
+				8EAD19032EE59052007CF9D3 /* FilterView.swift in Sources */,
 				8EAD18CD2EE5864A007CF9D3 /* InteractiveCardGalleryAppApp.swift in Sources */,
+				8EAD18E52EE586C6007CF9D3 /* Product.swift in Sources */,
+				8EAD18FB2EE58AC5007CF9D3 /* CardItem.swift in Sources */,
+				8EAD18EB2EE58742007CF9D3 /* CardView.swift in Sources */,
+				8EAD18F92EE58A9E007CF9D3 /* ProductCategory.swift in Sources */,
+				8EAD19012EE58FD0007CF9D3 /* CartItemRow.swift in Sources */,
+				8EAD18FF2EE58B7B007CF9D3 /* CartView.swift in Sources */,
+				8EAD18F72EE58A89007CF9D3 /* ProductFeature.swift in Sources */,
+				8E6273522EE6E6F70067A4C6 /* FeatureRow.swift in Sources */,
+				8EAD18FD2EE58B2C007CF9D3 /* CategoryChip.swift in Sources */,
+				8EAD18F22EE58831007CF9D3 /* ProductGalleryViewModel.swift in Sources */,
+				8EAD18EF2EE58789007CF9D3 /* DetailView.swift in Sources */,
+				8EAD18E82EE58716007CF9D3 /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -308,8 +381,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				8EAD18D02EE5864A007CF9D3 /* ContentView.swift in Sources */,
 				8EAD18CE2EE5864A007CF9D3 /* InteractiveCardGalleryAppApp.swift in Sources */,
+				8EAD18F32EE58831007CF9D3 /* ProductGalleryViewModel.swift in Sources */,
+				8EAD18ED2EE5876E007CF9D3 /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
